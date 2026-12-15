@@ -189,6 +189,8 @@ rep('r.status!=="live"?m.jsx("button",{onClick:E,', 'ohAlways(r)?m.jsx("span",{c
 rep('[p,x]=D.useState("orders"),', '[p,x]=D.useState("orders"),ohT=D.useRef(!1),_ohT=D.useEffect(()=>{r&&ohAlways(r)&&!ohT.current&&(ohT.current=!0,x("products"))},[r]),')
 # 6-3) 주문 중(닉네임 확인 뒤 상품·장바구니·배송지·입금)에는 홈의 라이브 화면·LIVE 목록 숨기기 (2026-12-15 혜)
 rep('m.jsx("div",{className:"mt-4",children:t?m.jsx("div",{className:"aspect-[4/3] animate-pulse', 'm.jsx("div",{className:"mt-4 oho-livebox",children:t?m.jsx("div",{className:"aspect-[4/3] animate-pulse')
+# 6-4) 카카오 우편번호 새 주소 (t1.daumcdn.net 은 2026-12-20 이후 종료 예정 → t1.kakaocdn.net)
+rep('https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js', 'https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js')
 # 7) 스타일
 if 'id="oh-home-order"' in s: s = re.sub(r'<style id="oh-home-order">[\s\S]*?</style>\n', lambda _m: CSS, s, count=1)
 else:
