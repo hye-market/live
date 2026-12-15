@@ -33,3 +33,4 @@ python3 scripts/oh_pro.py index.html          # 전체 디자인(맨 마지막):
 - 스튜디오 「내 라이브」 위 「＋ 상시 상품 등록」(또는 `#/studio?alw=1` — 혜마켓 오더 쇼핑몰 창 버튼) → `live_rooms` 에 방 하나(`status:"ended"`, `accept_after_end:true`, `ended_at: 2099-12-31` = 상시 표시, `ohAlways()`)를 만들고 그 방 화면에서 평소처럼 상품 등록. 두 번째부터는 같은 방으로 열려요. 스키마 변경 없음.
 - 홈 「① 주문하기」: 방송 중 → 다시보기 주문 → 상시 상품 순서로 받아요(오른쪽 표시 「상시 판매」). 홈 지난 방송 목록·방송 시작 버튼에서는 빠져요.
 - 상시 방 화면은 「상품」 탭이 먼저 열려요. `oh_home_order.py` 의 rep 은 새 문구가 이미 있으면 건너뛰어요(여러 번 돌려도 같음).
+- 주문 중(닉네임 「확인」 뒤)에는 `body.oho-on` → 홈 라이브 화면(`.oho-livebox`)·지금 LIVE·예고·지난 방송 숨김. 상시 상품일 땐 목록 제목 「판매 중인 상품」. 혜마켓 무료배송 기준 10만 원(live_settings.free_shipping_over, 서버 _live_recalc 가 계산).
