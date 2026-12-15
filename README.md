@@ -6,6 +6,7 @@
 ```
 python3 scripts/oh_clean.py index.html        # 밝은 화면·틱톡 링크
 python3 scripts/oh_home_order.py index.html   # 홈 「① 주문하기」 + 끝난 라이브 지우기 + 입금 캡처 보기
+python3 scripts/oh_pro.py index.html          # 전체 디자인(맨 마지막): 흰 바탕·검정 버튼·Pretendard·선 아이콘
 ```
 
 ## 홈 「① 주문하기」 (2026-12-15)
@@ -20,3 +21,6 @@ python3 scripts/oh_home_order.py index.html   # 홈 「① 주문하기」 + 끝
 
 ## 서버 (live-order, 추가만)
 `live_rooms.hidden_at`, `live_orders.proof_path · proof_at`, 저장소 `live-proof` + 정책 3개, 함수 `live_attach_proof(p_order, p_device, p_path)`.
+
+## 전체 디자인 (2026-12-15, 혜: 「전문가적으로」)
+`oh_pro.py` — 분홍·민트·그라데이션·그림자·이모지 메뉴를 걷어내고 흰 바탕·검정 버튼·옅은 회색 선·모서리 12px로 통일. 글꼴 Pretendard(jsdelivr, 화면을 막지 않게 늦게 불러옴). 새 화면은 이 규칙(색 `rgb(var(--c-fg/muted/line/bg))`, 버튼 `btn-brand`/`btn-ghost`)을 따라요.
